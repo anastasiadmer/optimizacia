@@ -1,0 +1,23 @@
+[
+  {
+    "file": "original.jpg",
+    "bytes": 1830709,
+    "width": 2400,
+    "height": 2400,
+    "format": "JPEG"
+  },
+  {
+    "file": "optimized.jpg",
+    "bytes": 186427,
+    "width": 2400,
+    "height": 2400,
+    "format": "JPEG"
+  },
+  {
+    "file": "optimized.webp",
+    "bytes": 152632,
+    "width": 2400,
+    "height": 2400,
+    "format": "WEBP"
+  }
+]

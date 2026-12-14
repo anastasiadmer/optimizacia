@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "expected": 200,
+    "ok": true
+  },
+  {
+    "path": "/about",
+    "status": 200,
+    "expected": 200,
+    "ok": true
+  },
+  {
+    "path": "/article/5",
+    "status": 200,
+    "expected": 200,
+    "ok": true
+  },
+  {
+    "path": "/article/abc",
+    "status": 404,
+    "expected": 404,
+    "ok": true
+  },
+  {
+    "path": "/nope",
+    "status": 404,
+    "expected": 404,
+    "ok": true
+  },
+  {
+    "path": "/article/99",
+    "status": 404,
+    "expected": 404,
+    "ok": true
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "headers": {
+    "Host": "127.0.0.1:8124",
+    "Date": "Mon, 14 Dec 2026 11:32:44 GMT",
+    "Connection": "close",
+    "X-Powered-By": "PHP/8.4.24",
+    "Content-Type": "text/event-stream; charset=utf-8",
+    "Cache-Control": "no-cache",
+    "X-Accel-Buffering": "no"
+  },
+  "events": [
+    {
+      "retry": "3000",
+      "received_s": 0.002
+    },
+    {
+      "id": "1",
+      "event": "notice",
+      "data": "{\"text\":\"Событие 1\",\"type\":\"notice\"}",
+      "received_s": 0.002
+    },
+    {
+      "id": "2",
+      "event": "notice",
+      "data": "{\"text\":\"Событие 2\",\"type\":\"notice\"}",
+      "received_s": 2.002
+    },
+    {
+      "id": "3",
+      "event": "warning",
+      "data": "{\"text\":\"Событие 3\",\"type\":\"warning\"}",
+      "received_s": 4.003
+    },
+    {
+      "id": "4",
+      "event": "notice",
+      "data": "{\"text\":\"Событие 4\",\"type\":\"notice\"}",
+      "received_s": 6.006
+    }
+  ]
+}

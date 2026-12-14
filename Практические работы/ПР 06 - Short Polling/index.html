@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Short Polling</title><style>body{font:18px system-ui;margin:32px;max-width:640px}button,select{font:inherit;padding:8px;margin-right:8px}#status{color:#334155}</style></head>
+<body><h1>Уведомления</h1><label for="interval">Интервал:</label><select id="interval"><option value="3000">3 секунды</option><option value="1000">1 секунда</option></select><button id="start">Начать</button><button id="stop">Остановить</button><p id="status">Ожидание</p><p>Запросов: <span id="count">0</span></p><ul id="list"></ul>
+<script>
+let count=0,timer=null,controller=null,stopped=true,run=0;
+const statusNode=document.querySelector('#status');
+async function poll(token){
+ if(stopped||token!==run)return;
+ controller=new AbortController();
+ try{
+  const r=await fetch('events.php',{cache:'no-store',signal:controller.signal});
+  if(!r.ok)throw Error('HTTP '+r.status);
+  const data=await r.json(); if(stopped||token!==run)return;
+  document.querySelector('#list').replaceChildren(...data.events.map(text=>{const li=document.createElement('li');li.textContent=text;return li}));
+  statusNode.textContent='Обновлено: '+new Date().toLocaleTimeString();
+ }catch(error){if(!stopped&&token===run)statusNode.textContent='Ошибка: '+error.message;}
+ finally{if(!stopped&&token===run){document.querySelector('#count').textContent=++count;timer=setTimeout(()=>poll(token),Number(document.querySelector('#interval').value));}}
+}
+function stopPolling(){stopped=true;run++;clearTimeout(timer);controller?.abort();statusNode.textContent='Опрос остановлен';}
+function startPolling(){stopPolling();stopped=false;count=0;document.querySelector('#count').textContent=0;poll(run);}
+document.querySelector('#start').onclick=startPolling;document.querySelector('#stop').onclick=stopPolling;addEventListener('pagehide',stopPolling);startPolling();
+</script></body></html>

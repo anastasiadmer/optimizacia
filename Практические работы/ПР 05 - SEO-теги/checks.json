@@ -1,0 +1,56 @@
+[
+  {
+    "version": "before",
+    "page": "about.html",
+    "title_length": 150,
+    "description_length": 0,
+    "h1": 2,
+    "empty_alt": 1,
+    "og_tags": 5
+  },
+  {
+    "version": "before",
+    "page": "contacts.html",
+    "title_length": 150,
+    "description_length": 0,
+    "h1": 2,
+    "empty_alt": 1,
+    "og_tags": 5
+  },
+  {
+    "version": "before",
+    "page": "index.html",
+    "title_length": 35,
+    "description_length": 58,
+    "h1": 1,
+    "empty_alt": 0,
+    "og_tags": 5
+  },
+  {
+    "version": "after",
+    "page": "about.html",
+    "title_length": 31,
+    "description_length": 39,
+    "h1": 1,
+    "empty_alt": 0,
+    "og_tags": 5
+  },
+  {
+    "version": "after",
+    "page": "contacts.html",
+    "title_length": 23,
+    "description_length": 38,
+    "h1": 1,
+    "empty_alt": 0,
+    "og_tags": 5
+  },
+  {
+    "version": "after",
+    "page": "index.html",
+    "title_length": 35,
+    "description_length": 58,
+    "h1": 1,
+    "empty_alt": 0,
+    "og_tags": 5
+  }
+]

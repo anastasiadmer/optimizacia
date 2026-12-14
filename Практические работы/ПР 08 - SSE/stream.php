@@ -1,0 +1,2 @@
+<?php
+header('Content-Type: text/event-stream; charset=utf-8');header('Cache-Control: no-cache');header('X-Accel-Buffering: no');echo "retry: 3000\n\n";flush();for($i=1;$i<=10&&!connection_aborted();$i++){$type=$i%3===0?'warning':'notice';echo 'id: '.$i."\n".'event: '.$type."\n".'data: '.json_encode(['text'=>'Событие '.$i,'type'=>$type],JSON_UNESCAPED_UNICODE)."\n\n";@ob_flush();flush();sleep(2);}

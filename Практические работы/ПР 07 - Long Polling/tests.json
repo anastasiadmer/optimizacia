@@ -1,0 +1,32 @@
+{
+  "method": "Python requests HTTP client, PHP development server; not DevTools",
+  "responses": [
+    {
+      "sent_version": 0,
+      "elapsed_s": 0.002,
+      "status": 200,
+      "json": {
+        "version": 1,
+        "message": "Начальное уведомление"
+      }
+    },
+    {
+      "sent_version": 1,
+      "elapsed_s": 1.502,
+      "status": 200,
+      "json": {
+        "version": 2,
+        "message": "Новое уведомление"
+      }
+    },
+    {
+      "sent_version": 2,
+      "elapsed_s": 20.011,
+      "status": 200,
+      "json": {
+        "version": 2,
+        "message": "Новое уведомление"
+      }
+    }
+  ]
+}

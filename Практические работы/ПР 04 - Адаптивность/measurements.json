@@ -1,0 +1,90 @@
+[
+  {
+    "viewport": 375,
+    "scroll": 375,
+    "visible": [
+      "card a",
+      "card c",
+      "card d",
+      "card e",
+      "card f"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 337
+      }
+    ]
+  },
+  {
+    "viewport": 550,
+    "scroll": 550,
+    "visible": [
+      "card b",
+      "card c",
+      "card d",
+      "card e",
+      "card f"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 495
+      }
+    ]
+  },
+  {
+    "viewport": 850,
+    "scroll": 850,
+    "visible": [
+      "card a",
+      "card b",
+      "card c",
+      "card d",
+      "card e",
+      "card f"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 297
+      }
+    ]
+  },
+  {
+    "viewport": 1440,
+    "scroll": 1440,
+    "visible": [
+      "card a",
+      "card b",
+      "card c",
+      "card d",
+      "card e",
+      "card f"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 503
+      }
+    ]
+  },
+  {
+    "viewport": 2400,
+    "scroll": 2400,
+    "visible": [
+      "card a",
+      "card b",
+      "card c",
+      "card d",
+      "card e",
+      "card f"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 839
+      }
+    ]
+  }
+]

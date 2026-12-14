@@ -1,0 +1,1 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Учебный блог</title><style>body{max-width:760px;margin:60px auto;padding:20px;font:18px system-ui;color:#17233c}a{color:#1454a0}</style><header><nav><a href="/">Блог</a> · <a href="/about">О проекте</a></nav></header><main><?= $content ?></main></html>
