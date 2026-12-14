@@ -1,1 +1,0 @@
-document.querySelector('#show-note').addEventListener('click',()=>{const note=document.querySelector('#note');note.hidden=!note.hidden;document.querySelector('#show-note').setAttribute('aria-expanded',String(!note.hidden));});
