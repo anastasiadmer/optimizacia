@@ -40,5 +40,5 @@
 ## Вывод
 Структура и технические файлы созданы, ссылки проверены локально. Публикация остаётся отдельным этапом.
 
-## Источник задания
-[ЛР 3 Яны](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№3.md), [ЛР Sitemap Полины](https://github.com/PolinaShavrina/-web--/blob/main/lab_works/sitemap.md). Тематика самостоятельная, не RentCar.
+## Материалы для сверки и источники
+[ЛР 3 Яны](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№3.md), [ЛР Sitemap Полины](https://github.com/PolinaShavrina/-web--/blob/main/lab_works/sitemap.md).

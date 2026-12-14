@@ -33,7 +33,7 @@ W3C Validator не запускался. Рекомендации по пров�
 У каталога и проверенной карточки разные заголовки. Это не заменяет проверку дублирующихся title, description и canonical всего сайта в Screaming Frog.
 
 ## Вывод
-Проверена доступность выбранных материалов и их назначение. Внешние технические измерения остаются незавершёнными; ложных показателей в отчёт не внесено.
+Проверена доступность выбранных материалов и их назначение. Внешние технические измерения остаются незавершёнными.
 
-## Источник задания
+## Материалы для сверки и источники
 [ЛР 2 Яны](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№2.md). Источники: [главная](https://znanium.ru/), [каталог](https://znanium.ru/catalog), [карточка](https://znanium.ru/catalog/document?id=497255), [регистрация](https://znanium.ru/site/signup), [цены](https://znanium.ru/price/individuals), [контакты](https://znanium.ru/about/contacts), [карта](https://znanium.ru/map.html).
