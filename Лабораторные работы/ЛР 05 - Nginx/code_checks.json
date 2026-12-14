@@ -1,0 +1,20 @@
+{
+  "method": "PHP syntax lint only; no PHP-FPM or Ratchet execution",
+  "php_lint": [
+    {
+      "file": "Лабораторные работы/ЛР 05 - Nginx/phpapp/server.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 05 - Nginx/phpapp/server.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 05 - Nginx/phpapp/public/index.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 05 - Nginx/phpapp/public/index.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 05 - Nginx/phpapp/public/info.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 05 - Nginx/phpapp/public/info.php"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "xml_parsed": true,
+  "urls": 6,
+  "http_local": [
+    {
+      "path": "index.html",
+      "status": 200
+    },
+    {
+      "path": "catalog.html",
+      "status": 200
+    },
+    {
+      "path": "math.html",
+      "status": 200
+    },
+    {
+      "path": "programming.html",
+      "status": 200
+    },
+    {
+      "path": "faq.html",
+      "status": 200
+    },
+    {
+      "path": "contacts.html",
+      "status": 200
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "robots.txt",
+      "status": 200
+    }
+  ],
+  "public_host": "example.com placeholder"
+}

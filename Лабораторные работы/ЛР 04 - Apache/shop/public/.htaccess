@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteRule ^category/([a-z0-9-]+)/?$ category.php?slug=$1 [L,QSA]
+RewriteRule ^product/([a-z0-9-]+)/?$ product.php?slug=$1 [L,QSA]
+RewriteRule ^admin/add-product/?$ admin_add_product.php [L,QSA]

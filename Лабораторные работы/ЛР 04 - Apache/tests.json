@@ -1,0 +1,21 @@
+{
+  "syntax_exit": 0,
+  "syntax_output": "Syntax OK\n",
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "server": "Apache/2.4.68 (Debian)"
+    },
+    {
+      "path": "/missing-test",
+      "status": 404,
+      "server": "Apache/2.4.68 (Debian)"
+    },
+    {
+      "path": "/info.php",
+      "status": 403,
+      "server": "Apache/2.4.68 (Debian)"
+    }
+  ]
+}

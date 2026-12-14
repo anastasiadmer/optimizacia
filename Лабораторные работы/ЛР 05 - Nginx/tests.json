@@ -1,0 +1,21 @@
+{
+  "syntax_exit": 0,
+  "syntax_output": "nginx: the configuration file /mnt/data/optimizacia_reworked/Лабораторные работы/ЛР 05 - Nginx/local.conf syntax is ok\nnginx: configuration file /mnt/data/optimizacia_reworked/Лабораторные работы/ЛР 05 - Nginx/local.conf test is successful\n",
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "server": "nginx/1.26.3"
+    },
+    {
+      "path": "/missing-test",
+      "status": 404,
+      "server": "nginx/1.26.3"
+    },
+    {
+      "path": "/info.php",
+      "status": 403,
+      "server": "nginx/1.26.3"
+    }
+  ]
+}

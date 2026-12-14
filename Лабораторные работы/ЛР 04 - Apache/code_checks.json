@@ -1,0 +1,47 @@
+{
+  "method": "PHP syntax lint and Python SQLite schema tests, not PHP-FPM integration",
+  "php_lint": [
+    {
+      "file": "Лабораторные работы/ЛР 04 - Apache/shop/db.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/db.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 04 - Apache/shop/init.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/init.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/index.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/index.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/product.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/product.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/admin_add_product.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/admin_add_product.php"
+    },
+    {
+      "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/category.php",
+      "exit_code": 0,
+      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/category.php"
+    }
+  ],
+  "sqlite": {
+    "categories": 2,
+    "products": 2,
+    "valid_insert": 1,
+    "duplicate_slug": "rejected: UNIQUE constraint failed: products.slug",
+    "negative_price": "rejected: CHECK constraint failed: price>0",
+    "unknown_category": "rejected: FOREIGN KEY constraint failed",
+    "join": [
+      "Тест",
+      "Книги"
+    ]
+  }
+}

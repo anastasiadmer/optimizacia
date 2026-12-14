@@ -1,0 +1,38 @@
+{
+  "source": "public web text inspected 2026-12-14",
+  "pages": [
+    {
+      "url": "https://znanium.ru/",
+      "observed": [
+        "поиск",
+        "коллекции",
+        "ссылка регистрации"
+      ]
+    },
+    {
+      "url": "https://znanium.ru/catalog",
+      "observed": [
+        "книги",
+        "журналы",
+        "статьи",
+        "классификация"
+      ]
+    },
+    {
+      "url": "https://znanium.ru/catalog/document?id=497255",
+      "observed": [
+        "Линейная алгебра",
+        "2023",
+        "100 страниц",
+        "варианты доступа"
+      ]
+    }
+  ],
+  "not_measured": [
+    "DR",
+    "индексация",
+    "посещаемость",
+    "LCP",
+    "CLS"
+  ]
+}
