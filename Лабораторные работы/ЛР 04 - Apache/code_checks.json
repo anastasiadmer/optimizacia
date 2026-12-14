@@ -4,32 +4,32 @@
     {
       "file": "Лабораторные работы/ЛР 04 - Apache/shop/db.php",
       "exit_code": 0,
-      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/db.php"
+      "output": "No syntax errors detected in [локальный каталог]/Лабораторные работы/ЛР 04 - Apache/shop/db.php"
     },
     {
       "file": "Лабораторные работы/ЛР 04 - Apache/shop/init.php",
       "exit_code": 0,
-      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/init.php"
+      "output": "No syntax errors detected in [локальный каталог]/Лабораторные работы/ЛР 04 - Apache/shop/init.php"
     },
     {
       "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/index.php",
       "exit_code": 0,
-      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/index.php"
+      "output": "No syntax errors detected in [локальный каталог]/Лабораторные работы/ЛР 04 - Apache/shop/public/index.php"
     },
     {
       "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/product.php",
       "exit_code": 0,
-      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/product.php"
+      "output": "No syntax errors detected in [локальный каталог]/Лабораторные работы/ЛР 04 - Apache/shop/public/product.php"
     },
     {
       "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/admin_add_product.php",
       "exit_code": 0,
-      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/admin_add_product.php"
+      "output": "No syntax errors detected in [локальный каталог]/Лабораторные работы/ЛР 04 - Apache/shop/public/admin_add_product.php"
     },
     {
       "file": "Лабораторные работы/ЛР 04 - Apache/shop/public/category.php",
       "exit_code": 0,
-      "output": "No syntax errors detected in /mnt/data/optimizacia_по_Кармелите/Лабораторные работы/ЛР 04 - Apache/shop/public/category.php"
+      "output": "No syntax errors detected in [локальный каталог]/Лабораторные работы/ЛР 04 - Apache/shop/public/category.php"
     }
   ],
   "sqlite": {
@@ -43,5 +43,6 @@
       "Тест",
       "Книги"
     ]
-  }
+  },
+  "path_note": "Абсолютный путь рабочего каталога в выводе сокращён; результаты и коды завершения сохранены."
 }

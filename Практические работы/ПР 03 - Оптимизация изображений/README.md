@@ -33,5 +33,7 @@
 ## Вывод
 Размер уменьшен при неизменных ширине и высоте. Показатели сохранены в [measurements.json](measurements.json).
 
-## Материалы для сверки и источники
-[ПР 3 Полины](https://github.com/PolinaShavrina/-web--/blob/main/Практическая%20работа_3.md); [описание изображения scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
+## Источник изображения
+[описание изображения scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
+
+Условия и структура задания уточнены по предоставленным образцам.
